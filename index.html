@@ -3,25 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SIAPKAN.COM - Domain Premium untuk Brand Serius</title>
-  <meta name="description" content="SIAPKAN.COM adalah domain premium yang unik, ringkas, dan mudah diingat. Cocok untuk startup, instansi pendidikan, pemerintah, HR, event, logistik, dan platform digital nasional." />
+  <title>SIAPKAN.COM - Akuisisi Domain Premium</title>
+  <meta name="description" content="SIAPKAN.COM adalah domain .COM satu kata yang siap diakuisisi untuk perusahaan, institusi, dan platform digital nasional." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f4efe6;
-      --paper: #fffdf8;
-      --ink: #142327;
-      --muted: #5f6f73;
-      --brand: #b64926;
-      --brand-dark: #8f3216;
-      --accent: #ffd083;
-      --line: #dfd3c2;
-      --ok: #235c41;
-      --radius-lg: 24px;
-      --radius-md: 16px;
-      --shadow: 0 18px 50px rgba(20, 35, 39, 0.11);
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #f0f3f6;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #dbe2ea;
+      --navy: #0f2942;
+      --navy-dark: #091b2d;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --ok: #15803d;
+      --ok-soft: #f0fdf4;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 16px 40px rgba(15, 23, 42, 0.08);
     }
 
     * {
@@ -30,510 +34,765 @@
       padding: 0;
     }
 
-    body {
-      font-family: "Plus Jakarta Sans", sans-serif;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at 10% 10%, #fff7ea 0%, transparent 40%),
-        radial-gradient(circle at 90% 15%, #ffe8c2 0%, transparent 32%),
-        linear-gradient(160deg, #f3ede3 0%, #f7f3eb 48%, #f3e8d9 100%);
-      min-height: 100vh;
-      line-height: 1.6;
+    html {
+      scroll-behavior: smooth;
     }
 
-    .grain {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: 0.08;
-      background-image: radial-gradient(#000 0.4px, transparent 0.4px);
-      background-size: 5px 5px;
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      width: min(1120px, calc(100% - 2.2rem));
+      width: min(1140px, calc(100% - 2.4rem));
       margin: 0 auto;
     }
 
     .topbar {
-      padding: 1.15rem 0;
       position: sticky;
       top: 0;
-      z-index: 20;
-      backdrop-filter: blur(7px);
-      background: rgba(244, 239, 230, 0.8);
-      border-bottom: 1px solid rgba(143, 50, 22, 0.12);
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
     }
 
-    .topbar .container {
+    .topbar-inner {
+      min-height: 68px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 1rem;
+      justify-content: space-between;
+      gap: 1.2rem;
     }
 
-    .brand {
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      font-size: 1.05rem;
-      color: var(--ink);
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
     }
 
-    .chip {
-      border: 1px solid rgba(182, 73, 38, 0.32);
-      background: rgba(255, 255, 255, 0.68);
-      color: var(--brand-dark);
-      padding: 0.45rem 0.8rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #ffffff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: grid;
+      place-items: center;
+    }
+
+    .brand-name {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
       letter-spacing: 0.02em;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border-radius: 10px;
+      padding: 0.82rem 1.25rem;
+      border: 1px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-dark);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: var(--line);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-alt);
     }
 
     .hero {
-      padding: clamp(3rem, 8vw, 6.5rem) 0 2.8rem;
-      display: grid;
-      grid-template-columns: 1.25fr 0.95fr;
-      gap: 1.7rem;
-      align-items: stretch;
+      padding: clamp(2.8rem, 6vw, 4.6rem) 0 2.2rem;
     }
 
-    .hero-left,
-    .hero-right {
-      background: var(--paper);
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 1.8rem;
+      align-items: start;
+    }
+
+    .hero-main {
+      background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius-lg);
-      box-shadow: var(--shadow);
-      padding: clamp(1.2rem, 2.5vw, 2rem);
-      animation: rise 0.7s ease both;
+      padding: clamp(1.8rem, 3.5vw, 2.8rem);
+      box-shadow: var(--shadow-sm);
     }
 
-    .hero-right {
-      animation-delay: 0.12s;
-    }
-
-    .eyebrow {
+    .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      padding: 0.45rem 0.8rem;
+      gap: 0.5rem;
+      padding: 0.38rem 0.78rem;
       border-radius: 999px;
-      background: #fff4dc;
-      color: var(--brand-dark);
-      border: 1px solid #f2ce95;
-      font-size: 0.75rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: 0.02em;
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid #bbf7d0;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 99px;
+      background: var(--ok);
     }
 
     h1 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(2rem, 6vw, 4rem);
-      line-height: 1.07;
-      letter-spacing: -0.03em;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(2.05rem, 4.2vw, 3.15rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--navy);
       margin-bottom: 1rem;
-      max-width: 16ch;
     }
 
     .lead {
       color: var(--muted);
-      max-width: 60ch;
-      margin-bottom: 1.4rem;
+      font-size: 1.02rem;
+      max-width: 58ch;
+      margin-bottom: 1.6rem;
     }
 
     .cta-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.8rem;
-      margin-top: 1rem;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
     }
 
-    .btn {
-      text-decoration: none;
-      border-radius: 12px;
-      padding: 0.82rem 1.1rem;
-      font-weight: 700;
-      font-size: 0.9rem;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-primary {
-      background: var(--brand);
-      color: #fff;
-      box-shadow: 0 8px 18px rgba(182, 73, 38, 0.28);
-    }
-
-    .btn-secondary {
-      background: #fff8ec;
-      color: var(--brand-dark);
-      border: 1px solid #f2cd96;
-    }
-
-    .price-card {
+    .trust-strip {
       display: grid;
-      gap: 1rem;
-      align-content: start;
-      height: 100%;
-      background: linear-gradient(155deg, #fff 0%, #fff8e9 100%);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--line);
     }
 
-    .price-title {
-      font-size: 0.9rem;
-      font-weight: 700;
+    .trust-item strong {
+      display: block;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.96rem;
+      color: var(--navy);
+    }
+
+    .trust-item span {
+      font-size: 0.83rem;
       color: var(--muted);
+    }
+
+    .price-panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.6rem, 3vw, 2.2rem);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .price-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .price-label {
+      font-size: 0.78rem;
+      font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
+      color: var(--muted);
     }
 
-    .price-wrap {
-      display: grid;
-      gap: 0.35rem;
+    .ext-tag {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
     }
 
-    .price-old-row {
+    .price-strike-row {
       display: flex;
       align-items: center;
       gap: 0.6rem;
+      margin-bottom: 0.25rem;
     }
 
     .price-old {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.15rem;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1rem;
       font-weight: 600;
-      color: var(--muted);
+      color: #64748b;
       text-decoration: line-through;
-      text-decoration-thickness: 2px;
-      text-decoration-color: rgba(182, 73, 38, 0.7);
+      text-decoration-thickness: 1.5px;
+      text-decoration-color: #94a3b8;
     }
 
     .price-badge {
-      background: #fde8e1;
-      color: var(--brand-dark);
-      border: 1px solid rgba(182, 73, 38, 0.25);
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 0.2rem 0.55rem;
+      color: var(--ok);
+      background: var(--ok-soft);
+      border: 1px solid #bbf7d0;
+      padding: 0.18rem 0.55rem;
       border-radius: 999px;
-      letter-spacing: 0.02em;
     }
 
-    .price {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1;
-      color: var(--brand-dark);
+    .price-main {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(2rem, 3.2vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--navy);
+      letter-spacing: -0.02em;
     }
 
-    .small {
+    .price-note {
+      font-size: 0.88rem;
       color: var(--muted);
-      font-size: 0.9rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line);
     }
 
-    .list {
+    .check-list {
       display: grid;
-      gap: 0.55rem;
-      margin-top: 0.45rem;
+      gap: 0.7rem;
     }
 
-    .list p {
+    .check-item {
       display: flex;
-      gap: 0.55rem;
       align-items: flex-start;
-      color: #304045;
-      font-size: 0.92rem;
+      gap: 0.65rem;
+      font-size: 0.9rem;
+      color: var(--ink);
     }
 
-    .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 99px;
-      background: var(--ok);
-      margin-top: 0.42rem;
+    .check-icon {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
       flex: 0 0 auto;
+      margin-top: 0.12rem;
     }
 
     .section {
-      padding: 1.2rem 0 1.8rem;
+      padding: 1.4rem 0 2rem;
+    }
+
+    .section-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.6rem, 3vw, 2.4rem);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-header {
+      max-width: 64ch;
+      margin-bottom: 1.5rem;
     }
 
     .section-title {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(1.35rem, 4vw, 2rem);
-      line-height: 1.2;
-      margin-bottom: 0.7rem;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
     }
 
     .section-lead {
       color: var(--muted);
-      max-width: 70ch;
-      margin-bottom: 1.25rem;
+      font-size: 0.96rem;
     }
 
-    .grid {
+    .grid-4 {
       display: grid;
-      gap: 0.95rem;
       grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
     }
 
-    .card {
-      background: var(--paper);
-      border: 1px solid var(--line);
+    .use-card {
+      background: var(--surface-alt);
+      border: 1px solid #e2e8f0;
       border-radius: var(--radius-md);
-      padding: 1rem;
-      box-shadow: 0 10px 26px rgba(20, 35, 39, 0.05);
+      padding: 1.15rem;
     }
 
-    .card h3 {
-      font-size: 1rem;
+    .use-card h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.96rem;
+      color: var(--navy);
       margin-bottom: 0.35rem;
     }
 
-    .card p {
+    .use-card p {
+      font-size: 0.87rem;
       color: var(--muted);
-      font-size: 0.91rem;
     }
 
     .two-col {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 1rem;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.4rem;
     }
 
-    .signal {
+    .bullet-stack {
       display: grid;
-      gap: 0.65rem;
-      margin-top: 0.25rem;
+      gap: 0.75rem;
     }
 
-    .signal p {
-      color: #2f4044;
-      font-size: 0.94rem;
-      padding-left: 0.4rem;
-      border-left: 3px solid #ecc07d;
-    }
-
-    .cta {
-      margin: 1rem 0 3.2rem;
-      background:
-        linear-gradient(130deg, #0f262d 0%, #1d3c45 60%, #254a50 100%);
-      border-radius: var(--radius-lg);
-      color: #f5f1e8;
-      padding: clamp(1.3rem, 3vw, 2rem);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 18px 50px rgba(8, 21, 25, 0.28);
-      display: grid;
-      gap: 1rem;
-      animation: rise 0.72s ease both;
-      animation-delay: 0.24s;
-    }
-
-    .cta h2 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(1.4rem, 3vw, 2.1rem);
-      line-height: 1.15;
-      max-width: 22ch;
-    }
-
-    .cta p {
-      color: #d4dedf;
-      max-width: 62ch;
-    }
-
-    .cta .contact {
+    .bullet-row {
       display: flex;
-      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.92rem;
+      color: var(--ink);
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid #eef2f6;
+    }
+
+    .bullet-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .bullet-mark {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      margin-top: 0.62rem;
+      flex: 0 0 auto;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .step-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      background: #ffffff;
+    }
+
+    .step-num {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    .step-card h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1rem;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .step-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .cta-panel {
+      margin: 1.4rem 0 3rem;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: clamp(1.8rem, 3.6vw, 2.8rem);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1.5rem;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-panel h2 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      line-height: 1.18;
+      margin-bottom: 0.6rem;
+    }
+
+    .cta-panel p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      max-width: 54ch;
+    }
+
+    .contact-stack {
+      display: grid;
       gap: 0.7rem;
     }
 
-    .cta .contact a {
-      color: #fffaf0;
+    .contact-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       text-decoration: none;
-      font-size: 0.94rem;
+      color: #ffffff;
       background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 0.62rem 0.85rem;
-      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .contact-link:hover {
+      background: rgba(255, 255, 255, 0.14);
     }
 
     footer {
-      padding: 0 0 1.8rem;
-      color: #596a6e;
-      font-size: 0.82rem;
-      text-align: center;
+      border-top: 1px solid var(--line);
+      background: #ffffff;
+      padding: 1.35rem 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
     }
 
     @media (max-width: 980px) {
-      .hero,
-      .two-col {
+      .hero-grid,
+      .two-col,
+      .cta-panel {
         grid-template-columns: 1fr;
       }
 
-      .grid {
+      .grid-4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nav-links {
+        display: none;
       }
     }
 
     @media (max-width: 640px) {
-      .grid {
+      .grid-4,
+      .process-grid,
+      .trust-strip {
         grid-template-columns: 1fr;
       }
 
-      h1 {
-        max-width: 100%;
-      }
-
-      .topbar {
-        position: static;
-      }
-    }
-
-    @keyframes rise {
-      from {
-        opacity: 0;
-        transform: translateY(14px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
+      .topbar-inner {
+        min-height: 62px;
       }
     }
   </style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
   <header class="topbar">
-    <div class="container">
-      <div class="brand">SIAPKAN.COM</div>
-      <div class="chip">Domain Premium - Siap Akuisisi</div>
+    <div class="container topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-mark">S</div>
+        <div class="brand-name">SIAPKAN.COM</div>
+      </div>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#harga">Penawaran</a>
+        <a href="#kegunaan">Sektor</a>
+        <a href="#proses">Proses Transfer</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="btn btn-primary" href="#kontak">Ajukan Akuisisi</a>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <article class="hero-left">
-        <span class="eyebrow">Nama kuat untuk brand nasional</span>
-        <h1>Domain unik  SIAPKAN.COM tersedia untuk dibeli sekarang.</h1>
-        <p class="lead">
-          Satu kata Bahasa Indonesia yang tegas, mudah diingat, dan relevan lintas industri.
-          Ideal untuk perusahaan, platform digital, lembaga pendidikan, hingga instansi publik
-          yang ingin identitas online profesional dan kredibel.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#kontak">Ajukan Penawaran</a>
-          <a class="btn btn-secondary" href="#kegunaan">Lihat Kegunaan</a>
-        </div>
-      </article>
-
-      <aside class="hero-right price-card" id="harga">
-        <p class="price-title">Harga Penawaran</p>
-        <div class="price-wrap">
-          <div class="price-old-row">
-            <span class="price-old">Rp 50.000.000</span>
-            <span class="price-badge">Hemat 10%</span>
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Tersedia untuk Akuisisi Langsung
           </div>
-          <p class="price">Rp 45.000.000</p>
+          <h1>Aset digital satu kata untuk brand dan institusi berskala nasional.</h1>
+          <p class="lead">
+            <strong>SIAPKAN.COM</strong> menawarkan kejelasan merek, kredibilitas ekstensi .COM,
+            serta daya ingat tinggi untuk produk digital, program pelatihan, layanan publik,
+            dan ekspansi korporasi.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#kontak">Hubungi Penjual</a>
+            <a class="btn btn-secondary" href="#proses">Lihat Mekanisme Transfer</a>
+          </div>
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong>1 Kata (7 Huruf)</strong>
+              <span>Mudah dilafalkan &amp; diketik</span>
+            </div>
+            <div class="trust-item">
+              <strong>Ekstensi .COM</strong>
+              <span>Standar kredibilitas global</span>
+            </div>
+            <div class="trust-item">
+              <strong>Transfer Resmi</strong>
+              <span>Proses tercatat di registrar</span>
+            </div>
+          </div>
         </div>
-        <p class="small">Harga wajar untuk domain .COM premium satu kata. Masih dapat dinegosiasikan untuk transaksi cepat.</p>
-        <div class="list">
-          <p><span class="dot"></span>Transfer domain resmi melalui registrar</p>
-          <p><span class="dot"></span>Bantuan proses migrasi dan serah terima</p>
-          <p><span class="dot"></span>Dokumen kepemilikan transparan</p>
-        </div>
-      </aside>
+
+        <aside class="price-panel" id="harga">
+          <div class="price-head">
+            <span class="price-label">Penawaran Saat Ini</span>
+            <span class="ext-tag">.COM Exact Match</span>
+          </div>
+          <div>
+            <div class="price-strike-row">
+              <span class="price-old">Rp 50.000.000</span>
+              <span class="price-badge">Hemat 10%</span>
+            </div>
+            <div class="price-main">Rp 45.000.000</div>
+          </div>
+          <p class="price-note">
+            Harga penawaran langsung. Negosiasi terbuka untuk pembeli korporasi maupun transaksi escrow terverifikasi.
+          </p>
+          <div class="check-list">
+            <div class="check-item">
+              <span class="check-icon">&#10003;</span>
+              <span>Pemindahan kepemilikan domain resmi melalui registrar</span>
+            </div>
+            <div class="check-item">
+              <span class="check-icon">&#10003;</span>
+              <span>Pendampingan DNS, nameserver, dan serah terima akun</span>
+            </div>
+            <div class="check-item">
+              <span class="check-icon">&#10003;</span>
+              <span>Bukti transaksi dan riwayat kepemilikan transparan</span>
+            </div>
+          </div>
+          <a class="btn btn-primary" href="#kontak">Ajukan Penawaran Resmi</a>
+        </aside>
+      </div>
     </section>
 
     <section class="section" id="kegunaan">
-      <h2 class="section-title">Cocok digunakan untuk apa saja?</h2>
-      <p class="section-lead">
-        Kata "siapkan" punya makna aksi, kesiapan, dan eksekusi. Ini membuat SIAPKAN.COM fleksibel
-        untuk banyak model bisnis dan kampanye institusi.
-      </p>
-      <div class="grid">
-        <article class="card">
-          <h3>Platform Rekrutmen</h3>
-          <p>Portal karier, pelatihan kerja, dan onboarding kandidat.</p>
+      <div class="section-box">
+        <div class="section-header">
+          <h2 class="section-title">Relevansi Lintas Sektor</h2>
+          <p class="section-lead">
+            Kata kerja &ldquo;siapkan&rdquo; berorientasi pada tindakan dan kesiapan operasional,
+            sehingga mudah diposisikan sebagai nama platform utama maupun kampanye strategis.
+          </p>
+        </div>
+        <div class="grid-4">
+          <article class="use-card">
+            <h3>Rekrutmen &amp; HR</h3>
+            <p>Portal karier, asesmen kandidat, dan program onboarding.</p>
+          </article>
+          <article class="use-card">
+            <h3>Edutech &amp; Sertifikasi</h3>
+            <p>Platform persiapan ujian, beasiswa, dan pelatihan profesi.</p>
+          </article>
+          <article class="use-card">
+            <h3>Event &amp; Konferensi</h3>
+            <p>Pusat registrasi, expo industri, dan agenda tahunan.</p>
+          </article>
+          <article class="use-card">
+            <h3>Logistik &amp; Rantai Pasok</h3>
+            <p>Infrastruktur koordinasi stok, armada, dan distribusi.</p>
+          </article>
+          <article class="use-card">
+            <h3>GovTech &amp; Publik</h3>
+            <p>Kanal informasi kesiapsiagaan, kesehatan, dan edukasi warga.</p>
+          </article>
+          <article class="use-card">
+            <h3>Keuangan &amp; Proteksi</h3>
+            <p>Layanan perencanaan dana, literasi, dan manajemen risiko.</p>
+          </article>
+          <article class="use-card">
+            <h3>Konsultansi Bisnis</h3>
+            <p>Pendampingan audit, kepatuhan, ekspansi, dan transformasi.</p>
+          </article>
+          <article class="use-card">
+            <h3>Perusahaan &amp; UMKM</h3>
+            <p>Fondasi domain jangka panjang untuk merek yang naik kelas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proses">
+      <div class="section-box">
+        <div class="section-header">
+          <h2 class="section-title">Alur Akuisisi &amp; Serah Terima</h2>
+          <p class="section-lead">
+            Dirancang agar aman bagi kedua belah pihak dengan tahapan verifikasi yang jelas.
+          </p>
+        </div>
+        <div class="process-grid">
+          <article class="step-card">
+            <div class="step-num">TAHAP 01</div>
+            <h3>Kesepakatan &amp; Verifikasi</h3>
+            <p>Konfirmasi harga, metode pembayaran (transfer langsung atau escrow), dan data penerima domain.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">TAHAP 02</div>
+            <h3>Pembukaan Kunci &amp; Auth Code</h3>
+            <p>Pelepasan domain lock dan penerbitan kode transfer resmi setelah pembayaran terkonfirmasi.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">TAHAP 03</div>
+            <h3>Aktivasi Penuh</h3>
+            <p>Domain masuk ke registrar tujuan Anda dan siap diarahkan ke server atau aplikasi utama.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="two-col">
+        <article class="section-box">
+          <div class="section-header">
+            <h2 class="section-title">Profil Pembeli yang Sesuai</h2>
+            <p class="section-lead">Organisasi yang membutuhkan identitas digital ringkas dan berwibawa.</p>
+          </div>
+          <div class="bullet-stack">
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Kementerian, dinas, atau lembaga dengan program edukasi publik</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Universitas, sekolah, lembaga bimbel, dan penyelenggara sertifikasi</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Perusahaan HR, outsourcing, dan penyedia talenta</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>BUMN, BUMD, startup produktivitas, dan yayasan sosial</span>
+            </div>
+          </div>
         </article>
-        <article class="card">
-          <h3>Edutech & Lembaga Kursus</h3>
-          <p>Brand untuk persiapan ujian, beasiswa, dan sertifikasi.</p>
-        </article>
-        <article class="card">
-          <h3>Event & Conference</h3>
-          <p>Landing pendaftaran acara, expo, seminar, dan workshop.</p>
-        </article>
-        <article class="card">
-          <h3>Logistik & Supply</h3>
-          <p>Kampanye operasional: siapkan stok, armada, dan distribusi.</p>
-        </article>
-        <article class="card">
-          <h3>GovTech & Layanan Publik</h3>
-          <p>Program sosialisasi kesiapan bencana, kesehatan, atau pemilu.</p>
-        </article>
-        <article class="card">
-          <h3>Fintech & Asuransi</h3>
-          <p>Edukasi literasi keuangan: siapkan dana, proteksi, masa depan.</p>
-        </article>
-        <article class="card">
-          <h3>Konsultan Bisnis</h3>
-          <p>Layanan persiapan ekspansi, audit, legal, dan transformasi digital.</p>
-        </article>
-        <article class="card">
-          <h3>UMKM hingga Enterprise</h3>
-          <p>Sama-sama relevan untuk brand lokal maupun perusahaan besar.</p>
+
+        <article class="section-box">
+          <div class="section-header">
+            <h2 class="section-title">Nilai Strategis Aset</h2>
+            <p class="section-lead">Faktor yang membedakan domain generik dari nama yang bertahan lama.</p>
+          </div>
+          <div class="bullet-stack">
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Bebas tanda hubung, angka, atau ejaan ambigu</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Menghemat biaya klarifikasi ejaan pada materi offline &amp; iklan</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Dapat dikembangkan menjadi ekosistem multi-produk</span>
+            </div>
+            <div class="bullet-row">
+              <span class="bullet-mark"></span>
+              <span>Memiliki nilai likuiditas dan aset jangka panjang</span>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="section two-col" id="instansi">
-      <article class="card">
-        <h2 class="section-title">Instansi yang paling ideal</h2>
-        <div class="list">
-          <p><span class="dot"></span>Kementerian / dinas dengan program edukasi publik</p>
-          <p><span class="dot"></span>Universitas, sekolah, bimbel, dan lembaga sertifikasi</p>
-          <p><span class="dot"></span>Perusahaan HR, outsourcing, dan talent platform</p>
-          <p><span class="dot"></span>BUMN/BUMD dengan program transformasi SDM</p>
-          <p><span class="dot"></span>Startup aplikasi produktivitas dan pelatihan</p>
-          <p><span class="dot"></span>Yayasan sosial dengan kampanye "siap" masyarakat</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <h2 class="section-title">Kenapa nilainya tinggi?</h2>
-        <div class="signal">
-          <p>Satu kata, 7 huruf, mudah diucapkan dan diketik.</p>
-          <p>Makna aktif: mendorong tindakan, bukan sekadar slogan.</p>
-          <p>Brandable: bisa dipakai sebagai nama produk, platform, atau gerakan nasional.</p>
-          <p>.COM tetap ekstensi paling dipercaya untuk bisnis serius.</p>
-        </div>
-      </article>
-    </section>
-
-    <section class="cta" id="kontak">
-      <h2>Amankan domain SIAPKAN.COM sebelum jadi milik orang lain.</h2>
-      <p>
-        Jika Anda sedang membangun brand jangka panjang, domain ini memberi pondasi nama
-        yang solid, singkat, dan kuat secara komunikasi. Hubungi kami untuk negosiasi dan
-        proses pembelian resmi.
-      </p>
-      <div class="contact">
-        <a href="https://wa.me/6285640067363" target="_blank" rel="noopener noreferrer">WhatsApp: 085640067363</a>
-        <a href="mailto:haziraazzafaroni12@gmail.com">Gmail: haziraazzafaroni12@gmail.com</a>
+    <section class="cta-panel" id="kontak">
+      <div>
+        <h2>Diskusikan akuisisi SIAPKAN.COM secara langsung.</h2>
+        <p>
+          Sertakan nama perusahaan atau PIC Anda saat menghubungi kami untuk mempercepat
+          verifikasi penawaran dan jadwal serah terima domain.
+        </p>
+      </div>
+      <div class="contact-stack">
+        <a class="contact-link" href="https://wa.me/6285640067363" target="_blank" rel="noopener noreferrer">
+          <span>WhatsApp</span>
+          <span>085640067363</span>
+        </a>
+        <a class="contact-link" href="mailto:haziraazzafaroni12@gmail.com">
+          <span>Email Resmi</span>
+          <span>haziraazzafaroni12@gmail.com</span>
+        </a>
       </div>
     </section>
   </main>
 
   <footer>
-    SIAPKAN.COM</footer>
+    <div class="container footer-inner">
+      <span>SIAPKAN.COM &mdash; Halaman Informasi Akuisisi Domain</span>
+      <span>Harga dan ketersediaan berlaku selama belum terjadi pengikatan transaksi.</span>
+    </div>
+  </footer>
 </body>
 </html>
 ```[cite: 1]
