@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
@@ -192,6 +192,38 @@
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.08em;
+    }
+
+    .price-wrap {
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .price-old-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .price-old {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: rgba(182, 73, 38, 0.7);
+    }
+
+    .price-badge {
+      background: #fde8e1;
+      color: var(--brand-dark);
+      border: 1px solid rgba(182, 73, 38, 0.25);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
     }
 
     .price {
@@ -404,7 +436,13 @@
 
       <aside class="hero-right price-card" id="harga">
         <p class="price-title">Harga Penawaran</p>
-        <p class="price">Rp 45.000.000</p>
+        <div class="price-wrap">
+          <div class="price-old-row">
+            <span class="price-old">Rp 50.000.000</span>
+            <span class="price-badge">Hemat 10%</span>
+          </div>
+          <p class="price">Rp 45.000.000</p>
+        </div>
         <p class="small">Harga wajar untuk domain .COM premium satu kata. Masih dapat dinegosiasikan untuk transaksi cepat.</p>
         <div class="list">
           <p><span class="dot"></span>Transfer domain resmi melalui registrar</p>
@@ -498,3 +536,4 @@
     SIAPKAN.COM</footer>
 </body>
 </html>
+```[cite: 1]
